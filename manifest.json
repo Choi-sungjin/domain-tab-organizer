@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "도메인별 탭 정리",
+  "version": "1.0.0",
+  "description": "버튼을 눌렀을 때만 현재 창의 열린 탭을 사이트(도메인)별 그룹으로 묶어 접어 줍니다. 고정 탭과 기존 그룹은 보존하며 기기 안에서만 동작합니다.",
+  "minimum_chrome_version": "91",
+  "permissions": [
+    "tabs",
+    "tabGroups"
+  ],
+  "action": {
+    "default_title": "도메인별 탭 정리",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+  }
+}
