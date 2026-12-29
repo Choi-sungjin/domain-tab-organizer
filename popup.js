@@ -309,5 +309,10 @@
     handleGroupClick();
   });
 
+  const versionEl = document.getElementById("app-version");
+  if (versionEl && chrome.runtime && typeof chrome.runtime.getManifest === "function") {
+    versionEl.textContent = chrome.runtime.getManifest().version;
+  }
+
   refreshPreview();
 })();
