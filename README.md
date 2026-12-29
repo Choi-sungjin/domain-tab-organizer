@@ -56,7 +56,7 @@
 ./linux/load-chrome.sh
 ```
 
-스크립트는 `manifest.json`과 필수 파일을 확인한 뒤, 실행 중인 Chrome에 `chrome://extensions`를 엽니다.
+스크립트는 `manifest.json`과 필수 파일을 확인하고, 올릴 폴더 경로를 출력합니다. 이미 켜 둔 Chrome 주소창에 `chrome://extensions`를 입력하면 됩니다.
 
 3. 오른쪽 위 **개발자 모드**를 켭니다.
 4. **압축해제된 확장 프로그램을 로드합니다**를 누르고, `manifest.json`이 있는 이 폴더를 고릅니다.

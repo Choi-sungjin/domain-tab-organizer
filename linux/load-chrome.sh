@@ -46,8 +46,5 @@ fi
 
 echo "Chrome: $($CHROME --version)"
 echo "올릴 폴더: $ROOT"
-echo "chrome://extensions 에서 개발자 모드를 켠 뒤, 위 폴더를 압축해제 확장으로 로드하세요."
-
-if [[ -n "${DISPLAY:-}" ]]; then
-  "$CHROME" "chrome://extensions" >/dev/null 2>&1 &
-fi
+echo "이미 켜 둔 Chrome 주소창에 chrome://extensions 를 입력하세요."
+echo "개발자 모드를 켠 뒤, 위 폴더를 압축해제 확장으로 로드하면 됩니다."
